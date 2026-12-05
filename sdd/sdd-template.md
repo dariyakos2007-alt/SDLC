@@ -235,7 +235,7 @@ Frontend зависит от Backend (через REST API). Backend зависи
 * **Representation**: Диаграмма описывает статическую структуру данных. Включает сущности `User`, `Order`, `Cart`, `Dish`, `CateringSet`, а также сервисный слой (`OrderService`, `DeliveryCalculator`). Показаны связи композиции (корзина и её элементы) и ассоциации (пользователь и заказы).
 * **More Information**: Реализует требования REQ-FUNC-001...008.
 
-![Диаграмма классов](../images/Class-diagram.png)
+![Диаграмма классов](..docs/images/Class-diagram.png)
 
 ### 3.10 Представление: Диаграмма компонентов
 * **ID**: VIEW-010-ComponentDiagram
@@ -243,7 +243,7 @@ Frontend зависит от Backend (через REST API). Backend зависи
 * **Representation**: Диаграмма отражает разделение на клиентскую (React SPA) и серверную (Spring Boot) части. Показаны интерфейсы `REST API` и `JDBC`, а также слои контроллеров, сервисов и репозиториев.
 * **More Information**: Соответствует ADR-0001, ADR-0002.
 
-![Диаграмма компонентов](../images/Component-diagram.png)
+![Диаграмма компонентов](..docs/images/Component-diagram.png)
 
 ### 3.11 Представление: Диаграмма развертывания
 * **ID**: VIEW-011-DeploymentDiagram
@@ -251,7 +251,7 @@ Frontend зависит от Backend (через REST API). Backend зависи
 * **Representation**: Показана физическая архитектура. Клиентское устройство (браузер) взаимодействует по HTTPS с сервером Linux, на котором через Docker Engine запущены контейнеры `web` (Nginx), `api` (Spring Boot) и `db` (PostgreSQL).
 * **More Information**: Соответствует ADR-0005, REQ-INST-001.
 
-![Диаграмма развертывания](../images/Diagram-3.png)
+![Диаграмма развертывания](..docs/images/Diagram-3.png)
 ---
 
 ## 4. Решения {#4-decisions}
